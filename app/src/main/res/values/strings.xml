@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Dashcam</string>
+    <string name="notification_channel">Recording</string>
+</resources>
